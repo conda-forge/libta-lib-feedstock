@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: libta-lib
-  version: "0.8.3"
+  version: "0.8.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://github.com/TA-Lib/ta-lib/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: e5289e3f7f651988e8cc9d0ee3ebac44951c56ff203cd49fbf54f70999e9e569
+    sha256: d7518f8210dbcfd7d5886b9502caed5b840538d8a29e5acda8e8562a58412368
 
 build:
   number: 0
